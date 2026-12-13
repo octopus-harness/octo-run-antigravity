@@ -1,0 +1,15 @@
+{
+  "name": "octo-run",
+  "displayName": "Octo Run",
+  "version": "1.0.0",
+  "description": "Run octo-com command definitions directly in Antigravity via /run.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/octopus-harness/octo-run-antigravity"
+  },
+  "suggestedPrompts": [
+    "/run help",
+    "/run help --details",
+    "/run astronomer_find \"climate change\""
+  ]
+}
