@@ -6,7 +6,7 @@
 </p>
 
 [![Platform](https://img.shields.io/badge/Platform-Google%20Antigravity-4285F4?logo=google&logoColor=white)](https://github.com/octopus-harness/octo-run-antigravity)
-[![Ecosystem](https://img.shields.io/badge/Ecosystem-octo--com-111827)](https://github.com/octopus-ai/octo-com)
+<a href="https://github.com/octopus-harness/octopus"><img src="https://img.shields.io/badge/Part_Of-Octopus_Harness-d946ef?style=flat-square" alt="Octopus Harness"></a>
 [![Companion](https://img.shields.io/badge/OpenCode-octo--run--opencode-6366F1)](https://github.com/octopus-harness/octo-run-opencode)
 
 > 
