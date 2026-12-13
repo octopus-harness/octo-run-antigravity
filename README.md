@@ -9,7 +9,7 @@ An Antigravity plugin that adds a `/run` skill, porting [octo-run-opencode](http
 ```text
 /run help
 /run help --details
-/run astronomer_find "climate change"
+/run astronomer_find 'alpha centauri'
 ```
 
 ## How it works
