@@ -1,13 +1,15 @@
-# Octo Run for Google Antigravity
+# octo-tun-antigravity 🐙
+
+<p align="center">
+    <strong>Run your octo-com runbooks straight from Google Antigravity — one slash command, zero copy-paste.</strong><br>
+    <em>Your reusable prompts and agent runbooks live in Git via <a href="https://github.com/octopus-harness/octo-com">octo-com</a>. This plugin makes them one keystroke away inside OpenCode.</em>
+</p>
 
 [![Platform](https://img.shields.io/badge/Platform-Google%20Antigravity-4285F4?logo=google&logoColor=white)](https://github.com/octopus-harness/octo-run-antigravity)
 [![Ecosystem](https://img.shields.io/badge/Ecosystem-octo--com-111827)](https://github.com/octopus-ai/octo-com)
 [![Companion](https://img.shields.io/badge/OpenCode-octo--run--opencode-6366F1)](https://github.com/octopus-harness/octo-run-opencode)
 
-> **Bring [octo-com](https://github.com/octopus-ai/octo-com) workflows into Google Antigravity with a single `/run` command.**
-
-`octo-run-antigravity` is a lightweight native plugin that adds a `/run` slash-command skill to Google Antigravity—delivering the same fast, predictable command-execution workflow as [octo-run-opencode](https://github.com/octopus-harness/octo-run-opencode).
-
+> 
 ---
 
 ## Why Octo Run?
